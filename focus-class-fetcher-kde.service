@@ -1,0 +1,13 @@
+[Unit]
+Description=Focus Class Fetcher (KDE) — writes the focused window class for Razer_Mouse_Linux
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/focus-class-fetcher-kde
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
